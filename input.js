@@ -1,1 +1,1 @@
-fix typo in prompt
+add greating
